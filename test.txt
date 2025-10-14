@@ -1,0 +1,6 @@
+error 1
+normal 2
+error 3
+normal 4
+normal 5
+error 6
